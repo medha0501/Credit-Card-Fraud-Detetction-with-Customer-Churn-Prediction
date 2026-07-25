@@ -24,11 +24,14 @@ def plot_roc_curve(fpr, tpr, roc_auc, title, ax=None, color="crimson"):
 
 def plot_risk_dashboard(fraud_prob, churn_prob):
     """Bar chart of fraud vs. churn risk for a single scored transaction/customer."""
+    labels = ["Fraud (Security Risk)", "Churn (Retention Risk)"]
     plt.figure(figsize=(8, 4))
     sns.barplot(
-        x=["Fraud (Security Risk)", "Churn (Retention Risk)"],
+        x=labels,
         y=[fraud_prob, churn_prob],
+        hue=labels,
         palette="magma",
+        legend=False,
     )
     plt.axhline(0.5, color="black", linestyle="--")
     plt.title("Real-Time Financial Risk Dashboard")
