@@ -1,0 +1,19 @@
+# Large/raw datasets (download instructions in README)
+data/creditcard.csv
+
+# Trained model artifacts
+models/*.pkl
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.vscode/
